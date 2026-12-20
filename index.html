@@ -1,3 +1,5 @@
+cd /home/project/travelRecommendation
+cat << 'EOF' > travel_recommendation.html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,7 +8,7 @@
   <title>TravelBloom — Travel Recommendation</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: Arial, sans-serif; line-height: 1.5; }
+    body { font-family: Arial, sans-serif; line-height: 1.5; color: #111827; }
     nav {
       display: flex;
       flex-wrap: wrap;
@@ -28,6 +30,19 @@
     #resetBtn { background: #e5e7eb; color: #111827; }
     section { padding: 48px 20px; max-width: 960px; margin: 0 auto; }
     #results { padding: 0 20px 40px; max-width: 960px; margin: 0 auto; }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .team-card {
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      padding: 16px;
+      background: #f9fafb;
+    }
+    .role { display: inline-block; margin-top: 8px; font-weight: bold; color: #0f766e; }
   </style>
 </head>
 <body>
@@ -55,7 +70,29 @@
 
     <section id="about">
       <h2>About Us</h2>
-      <p>We help travelers plan memorable trips with practical destination recommendations.</p>
+      <p>
+        TravelBloom helps travelers explore beaches, temples, and countries with clear
+        recommendations. Team guidance: verify destination names, keep image URLs working,
+        and test search results before every commit.
+      </p>
+
+      <div class="team-grid">
+        <div class="team-card">
+          <h3>Nkwocha Cornelius</h3>
+          <p>Owns product direction, final review, and release checks.</p>
+          <span class="role">CEO</span>
+        </div>
+        <div class="team-card">
+          <h3>Celina Thomas</h3>
+          <p>Maintains JSON entries, keyword matching, and layout quality.</p>
+          <span class="role">Team Lead</span>
+        </div>
+        <div class="team-card">
+          <h3>David Obi</h3>
+          <p>Handles user feedback, partner notes, and deployment readiness.</p>
+          <span class="role">Delivery Head</span>
+        </div>
+      </div>
     </section>
 
     <section id="contact">
@@ -67,3 +104,4 @@
   <script src="travel_recommendation.js"></script>
 </body>
 </html>
+EOF
