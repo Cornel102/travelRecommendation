@@ -1,4 +1,4 @@
-!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -27,20 +27,19 @@
     #searchBtn { background: #0d9488; color: #ffffff; }
     #resetBtn { background: #e5e7eb; color: #111827; }
     section { padding: 48px 20px; max-width: 960px; margin: 0 auto; }
-    #results { padding: 0 20px 40px; max-width: 960px; margin: 0 auto; }
-    .team-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
+    #home {
+      min-height: 260px;
+      color: #ffffff;
+      border-radius: 8px;
       margin-top: 20px;
+      background:
+        linear-gradient(rgba(17, 24, 39, 0.55), rgba(17, 24, 39, 0.55)),
+        url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80") center / cover no-repeat;
     }
-    .team-card {
-      border: 1px solid #d1d5db;
-      border-radius: 6px;
-      padding: 16px;
-      background: #f9fafb;
-    }
-    .role { display: inline-block; margin-top: 8px; font-weight: bold; color: #0f766e; }
+    #results { padding: 0 20px 40px; max-width: 960px; margin: 0 auto; }
+    #contactForm { margin-top: 16px; display: flex; flex-direction: column; gap: 12px; max-width: 440px; }
+    #contactForm input, #contactForm textarea { padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 4px; }
+    #contactForm button { width: fit-content; padding: 8px 16px; background: #0d9488; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
   </style>
 </head>
 <body>
@@ -54,7 +53,7 @@
     <div class="search-box">
       <input type="text" id="searchInput" placeholder="Enter destination or keyword" />
       <button type="button" id="searchBtn">Search</button>
-      <button type="button" id="resetBtn">Reset</button>
+      <button type="button" id="resetBtn">Clear</button>
     </div>
   </nav>
 
@@ -68,41 +67,17 @@
 
     <section id="about">
       <h2>About Us</h2>
-      <p>
-        TravelBloom helps travelers explore beaches, temples, and countries with clear
-        recommendations. Team guidance: verify destination names, keep image URLs working,
-        and test search results before every commit.
-      </p>
-
-      <div class="team-grid">
-        <div class="team-card">
-          <h3>Nkwocha Cornelius</h3>
-          <p>Owns product direction, final review, and release checks.</p>
-          <span class="role">CEO</span>
-        </div>
-        <div class="team-card">
-          <h3>Celina Thomas</h3>
-          <p>Maintains JSON entries, keyword matching, and layout quality.</p>
-          <span class="role">Team Lead</span>
-        </div>
-        <div class="team-card">
-          <h3>David Obi</h3>
-          <p>Handles user feedback, partner notes, and deployment readiness.</p>
-          <span class="role">Delivery Head</span>
-        </div>
-      </div>
+      <p>We help travelers plan memorable trips with practical destination recommendations.</p>
     </section>
 
     <section id="contact">
       <h2>Contact Us</h2>
-      <p>Reach out at <a href="mailto:corneliusnkwocha5@gmail.com">corneliusnkwocha5@gmail.com</a> for itinerary questions.</p>
-      <form id="contactForm" style="margin-top: 16px; display: flex; flex-direction: column; gap: 12px; max-width: 440px;">
-        <input type="text" name="name" placeholder="Your Name" required style="padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 4px;" />
-        <input type="email" name="email" placeholder="Your Email" required style="padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 4px;" />
-        <textarea name="message" rows="4" placeholder="Your Message" required style="padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 4px;"></textarea>
-        <button type="submit" style="width: fit-content; padding: 8px 16px; background: #0d9488; color: #ffffff; border: none; border-radius: 4px; cursor: pointer;">
-          Submit
-        </button>
+      <p>Reach out at corneliusnkwocha5@gmail.com for itinerary questions.</p>
+      <form id="contactForm">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Submit</button>
       </form>
     </section>
   </main>
